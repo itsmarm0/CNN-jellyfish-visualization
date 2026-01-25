@@ -9,3 +9,18 @@ The goal is to provide an intuitive understanding of:
 2) What intermediate layers capture (textures, shapes)
 
 3) What deeper layers represent (high‑level semantic features)
+
+About Dataset: 
+This dataset contains approximately 900 images of jellyfish, divided into six different classes/species:
+
+Moon jellyfish (Aurelia aurita)
+
+Barrel jellyfish (Rhizostoma pulmo)
+
+Blue jellyfish (Cyanea lamarckii)
+
+Compass jellyfish (Chrysaora hysoscella)
+
+Lion’s mane jellyfish (Cyanea capillata)
+
+Mauve stinger (Pelagia noctiluca)
