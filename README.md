@@ -10,7 +10,7 @@ The goal is to provide an intuitive understanding of:
 3) What deeper layers represent (high‑level semantic features)
 
 ## About Dataset
-https://www.kaggle.com/datasets/anshtanwar/jellyfish-types?resource=download
+Source: https://www.kaggle.com/datasets/anshtanwar/jellyfish-types?resource=download
 
 This dataset contains approximately 900 images of jellyfish, divided into six different classes/species:
 
