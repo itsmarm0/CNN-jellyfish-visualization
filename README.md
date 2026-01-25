@@ -20,3 +20,21 @@ This dataset contains approximately 900 images of jellyfish, divided into six di
 - Compass jellyfish (Chrysaora hysoscella)
 - Lion’s mane jellyfish (Cyanea capillata)
 - Mauve stinger (Pelagia noctiluca)
+
+
+## Project Notes and Observations
+
+In this project, the following libraries were used: **PyTorch**, **Matplotlib**, **PIL**, and **os**.
+
+### Model Performance and Learning Behavior
+
+- The CNN model successfully learned meaningful features:
+  - **Early layers:** edges  
+  - **Intermediate layers:** textures  
+  - **Deep layers:** full structures and species‑specific characteristics  
+
+- The **70% accuracy** on the test set indicates that the model was able to capture important visual patterns.
+
+- The visualization of **feature maps** confirms what type of information each layer processes, showing that the learning progression is natural and correct.
+
+- Different jellyfish species produce **distinct activation patterns** in the deeper layers, demonstrating that the model has learned species‑specific features.
