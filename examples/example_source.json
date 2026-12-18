@@ -1,0 +1,19 @@
+{
+  "image": "Moon_jellyfish/16.jpg",
+  "source_family": "Moon_jellyfish/16",
+  "selection": "first test record in deterministic split ordering",
+  "result": {
+    "predicted": "compass_jellyfish",
+    "gradcam_target": "compass_jellyfish",
+    "actual": "Moon_jellyfish",
+    "softmax_scores": {
+      "barrel_jellyfish": 0.027246931567788124,
+      "blue_jellyfish": 0.021536052227020264,
+      "compass_jellyfish": 0.34205055236816406,
+      "lions_mane_jellyfish": 0.23662416636943817,
+      "mauve_stinger_jellyfish": 0.21774284541606903,
+      "Moon_jellyfish": 0.1547994464635849
+    },
+    "note": "Softmax scores are not calibrated probabilities; Grad-CAM is a coarse attribution, not segmentation."
+  }
+}

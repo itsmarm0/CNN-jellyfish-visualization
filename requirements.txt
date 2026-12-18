@@ -1,0 +1,6 @@
+# Tested with Python 3.12 and PyTorch 2.7.1 CPU
+numpy==2.3.5
+Pillow>=11,<14
+matplotlib==3.10.8
+scikit-learn==1.8.0
+torch==2.7.1

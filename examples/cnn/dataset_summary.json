@@ -1,0 +1,44 @@
+{
+  "raw_images": 900,
+  "raw_originals": 319,
+  "raw_offline_augmented": 581,
+  "used_counts": {
+    "train": 630,
+    "val": 48,
+    "test": 48
+  },
+  "class_counts": {
+    "train": {
+      "Moon_jellyfish": 106,
+      "barrel_jellyfish": 106,
+      "blue_jellyfish": 105,
+      "compass_jellyfish": 103,
+      "lions_mane_jellyfish": 109,
+      "mauve_stinger_jellyfish": 101
+    },
+    "val": {
+      "Moon_jellyfish": 7,
+      "barrel_jellyfish": 6,
+      "blue_jellyfish": 8,
+      "compass_jellyfish": 9,
+      "lions_mane_jellyfish": 9,
+      "mauve_stinger_jellyfish": 9
+    },
+    "test": {
+      "Moon_jellyfish": 7,
+      "barrel_jellyfish": 6,
+      "blue_jellyfish": 8,
+      "compass_jellyfish": 9,
+      "lions_mane_jellyfish": 9,
+      "mauve_stinger_jellyfish": 9
+    }
+  },
+  "seed": 42,
+  "image_size": 96,
+  "batch_size": 32,
+  "epochs": 15,
+  "device": "cpu",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0005,
+  "torch_version": "2.7.1+cpu"
+}

@@ -1,0 +1,115 @@
+{
+  "test": {
+    "loss": 1.176488955815633,
+    "accuracy": 0.5416666666666666,
+    "macro_f1": 0.5384513147671043
+  },
+  "balanced_accuracy": 0.5542328042328042,
+  "majority_baseline_accuracy": 0.1875,
+  "test_count": 48,
+  "best_epoch": 7,
+  "best_val_macro_f1": 0.637508080155139,
+  "per_class": {
+    "barrel_jellyfish": {
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.5,
+      "support": 6.0
+    },
+    "blue_jellyfish": {
+      "precision": 0.8,
+      "recall": 0.5,
+      "f1-score": 0.6153846153846154,
+      "support": 8.0
+    },
+    "compass_jellyfish": {
+      "precision": 0.3,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.3157894736842105,
+      "support": 9.0
+    },
+    "lions_mane_jellyfish": {
+      "precision": 0.5333333333333333,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.6666666666666666,
+      "support": 9.0
+    },
+    "mauve_stinger_jellyfish": {
+      "precision": 1.0,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.36363636363636365,
+      "support": 9.0
+    },
+    "Moon_jellyfish": {
+      "precision": 0.8333333333333334,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.7692307692307693,
+      "support": 7.0
+    },
+    "accuracy": 0.5416666666666666,
+    "macro avg": {
+      "precision": 0.6444444444444445,
+      "recall": 0.5542328042328042,
+      "f1-score": 0.5384513147671043,
+      "support": 48.0
+    },
+    "weighted avg": {
+      "precision": 0.6486111111111111,
+      "recall": 0.5416666666666666,
+      "f1-score": 0.5296359342411975,
+      "support": 48.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      3,
+      4,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      3,
+      5,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      8,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      4,
+      1,
+      2,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      5
+    ]
+  ],
+  "parameters": 312030,
+  "duration_seconds": 109.53
+}
