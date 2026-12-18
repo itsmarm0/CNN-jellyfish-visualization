@@ -1,4 +1,4 @@
-# JellyVision — Jellyfish Classification & CNN Interpretability
+# JellyVision (Jellyfish Classification & CNN Interpretability)
 
 A PyTorch computer vision project for classifying six jellyfish species and examining how convolutional networks process underwater imagery. Building on the original academic CNN, this project introduces reproducible dataset preparation, source-aware evaluation, model comparison, feature-map visualization and class-specific Grad-CAM explanations.
 
